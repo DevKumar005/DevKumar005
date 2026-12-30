@@ -1,0 +1,19 @@
+<div>
+  <a href="https://profilecard-dev.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/about_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/about_light.svg" /><img alt="Dev Kumar Sharma (Visit Website)" src="assets/svg/about_light.svg" width="100%" /></picture></a>
+  <br/><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/map_graph_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/map_graph_light.svg" /><img alt="Explore my repositories and how they connect" src="assets/svg/map_graph_light.svg" width="100%" /></picture>
+  <br/><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/stats_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/stats_light.svg" /><img alt="My GitHub Stats" src="assets/svg/stats_light.svg" width="100%" /></picture>
+  <br/><br/>
+  <!-- CONTRIBUTIONS:START -->
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/contributions_header_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/contributions_header_light.svg" /><img alt="Open-Source Contributions" src="assets/svg/contributions_header_light.svg" width="100%" /></picture>
+  <br/>
+  <a href="https://github.com/DEADEND-47/CogniPlant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/contrib_deadend_47_cogniplant_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/contrib_deadend_47_cogniplant_light.svg" /><img alt="CogniPlant (DEADEND-47) — Contributed to backend and AI systems, building cited RAG pipelines, live knowledge graphs, NLP processing, and automated compliance workflows." src="assets/svg/contrib_deadend_47_cogniplant_light.svg" width="50%" /></picture></a><a href="https://github.com/DEADEND-47/SeeGuide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/contrib_deadend_47_seeguide_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/contrib_deadend_47_seeguide_light.svg" /><img alt="SeeGuide (DEADEND-47) — An OpenCV 5-powered, privacy-first vision assistant for blind and low-vision users, featuring agentic decision-making, real-time hazard awareness, OCR, and voice-guided scene understanding." src="assets/svg/contrib_deadend_47_seeguide_light.svg" width="50%" /></picture></a>
+  <br/>
+  <a href="https://github.com/anuragkumar80/FactFinder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/contrib_anuragkumar80_factfinder_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/contrib_anuragkumar80_factfinder_light.svg" /><img alt="FactFinder (anuragkumar80) — Contributed to AI development and integration, building intelligent search, NLP analysis, fact verification, and accurate response generation." src="assets/svg/contrib_anuragkumar80_factfinder_light.svg" width="50%" /></picture></a><a href="https://github.com/Rohit-pal01/GuardPay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/contrib_rohit_pal01_guardpay_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/contrib_rohit_pal01_guardpay_light.svg" /><img alt="GuardPay (Rohit-pal01) — Led overall project architecture and technical integration, built the interactive shopping workspace, live audit timelines, and API integration." src="assets/svg/contrib_rohit_pal01_guardpay_light.svg" width="50%" /></picture></a>
+  <!-- CONTRIBUTIONS:END -->
+</div>
+
+---
+
+All code and SVGs in this repository are custom-built. **All Rights Reserved** — see [LICENSE](LICENSE).
